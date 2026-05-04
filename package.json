@@ -1,0 +1,6 @@
+{
+  "name": "agent-jeld-analizador-de-texto-con-conteo-morj7soj",
+  "version": "1.0.0",
+  "description": "Proyecto de Jeld [Gen3]: analizador de texto con conteo de palabras y estadisticas",
+  "main": "index.js"
+}
